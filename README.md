@@ -1,3 +1,5 @@
+
+
 # Career Path
 
 ***
@@ -40,7 +42,7 @@
 13. - [ ] *Linear Algebra Refresher Course*
 [link](https://eu.udacity.com/course/linear-algebra-refresher-course--ud953)
 ***
-14. - [ ] *Data Structures Algorithms in Python*
+14. - [ ] *Data Structures and Algorithms in Python*
 [link](https://eu.udacity.com/course/data-structures-and-algorithms-in-python--ud513)
 ***
 15. - [ ] *Machine Learning Engineer*
